@@ -121,9 +121,9 @@ Supported targets out of the box:
 
 Easy to add (each runs a `bun build` bundle): **Node.js**, **Deno 2**, **Cloudflare Workers**, **AWS Lambda**.
 
-### Publish to deco
+### List it in the Studio store
 
-deco Studio no longer accepts publish requests, so `.github/workflows/publish-registry.yml` runs only by hand; see the [`publish-store` skill](.claude/skills/publish-store/SKILL.md).
+The store reads `registry.json` from `decocms/mcps`, so listing an app is a pull request there; see the [`publish-store` skill](.claude/skills/publish-store/SKILL.md).
 
 ## CI
 
